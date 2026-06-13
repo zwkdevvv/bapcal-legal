@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - BapCal</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            line-height: 1.8;
+            color: #1A1A1A;
+            background: #F0EDEA;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            background: #fff;
+            border-radius: 20px;
+            padding: 50px;
+            border: 1px solid rgba(0,0,0,0.06);
+            box-shadow: 0 4px 24px rgba(0,0,0,0.07);
+        }
+        .header { margin-bottom: 40px; padding-bottom: 28px; border-bottom: 1px solid rgba(0,0,0,0.08); }
+        h1 { font-size: 34px; font-weight: 700; color: #1A1A1A; letter-spacing: -0.5px; margin-bottom: 8px; }
+        .effective-date { font-size: 14px; color: #9E9E9E; }
+        h2 { font-size: 22px; font-weight: 700; color: #1A1A1A; margin-top: 40px; margin-bottom: 14px; }
+        h3 { font-size: 16px; font-weight: 600; color: #1A1A1A; margin-top: 24px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; color: #6B6B6B; font-size: 15px; }
+        ul { margin-left: 20px; margin-bottom: 14px; }
+        li { margin-bottom: 8px; color: #6B6B6B; font-size: 15px; }
+        strong { color: #1A1A1A; }
+        .section { margin-bottom: 8px; }
+        a { color: #C0392B; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .highlight-box {
+            background: #F0EDEA;
+            border-radius: 12px;
+            padding: 20px 24px;
+            margin: 16px 0;
+            border: 1px solid rgba(0,0,0,0.06);
+        }
+        .highlight-box p { margin-bottom: 0; }
+        footer { margin-top: 56px; padding-top: 24px; border-top: 1px solid rgba(0,0,0,0.08); text-align: center; color: #9E9E9E; font-size: 13px; }
+        .back { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; color: #C0392B; text-decoration: none; margin-bottom: 24px; }
+        .back:hover { text-decoration: underline; }
+        @media (max-width: 600px) { .container { padding: 32px 24px; margin: 20px auto; } h1 { font-size: 26px; } h2 { font-size: 19px; } }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" class="back">← BapCal Legal</a>
+        <div class="header">
+            <h1>Privacy Policy</h1>
+            <p class="effective-date">Effective June 10, 2026</p>
+        </div>
+
+        <div class="section">
+            <h2>Introduction</h2>
+            <p>BapCal ("we", "our", "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you use the BapCal iOS app.</p>
+            <div class="highlight-box">
+                <p><strong>The short version:</strong> BapCal lets you photograph your meals and optionally share them with a group of friends. We store only what you give us — photos, captions, and an optional display name. We never sell your data or show ads.</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Information We Collect</h2>
+
+            <h3>Device Identifier</h3>
+            <p>BapCal does not use traditional accounts or require sign-in. Instead, we generate a random unique identifier for your device on first launch and store it locally. This identifier is used to associate your photos and preferences with your device. It is not tied to your name, email, Apple ID, or any other identifying information.</p>
+
+            <h3>Content You Create</h3>
+            <ul>
+                <li><strong>Food photos</strong> — images you capture using the in-app camera and choose to post.</li>
+                <li><strong>Captions</strong> — optional text you add to a photo before posting.</li>
+                <li><strong>Display name</strong> — an optional name you set in Settings, visible to members of any group you belong to.</li>
+            </ul>
+
+            <h3>Group Data</h3>
+            <ul>
+                <li>Groups you create (name, invite code, member list).</li>
+                <li>Groups you join (your device ID is added to the group's member list).</li>
+            </ul>
+
+            <h3>Push Notification Token</h3>
+            <p>If you grant notification permission, we store your device's push notification token to send you alerts when group members post new photos. You can revoke this permission at any time in iOS Settings.</p>
+
+            <h3>Technical Data</h3>
+            <p>We store your device timezone to display post times correctly. We do not collect your location, contacts, microphone audio, or any health data.</p>
+        </div>
+
+        <div class="section">
+            <h2>How We Use Your Information</h2>
+            <ul>
+                <li>Display your food photos on your personal timeline.</li>
+                <li>Share photos with group members you have chosen to share with.</li>
+                <li>Show your display name to group members.</li>
+                <li>Send push notifications when group members post new photos (if you have granted permission).</li>
+                <li>Display post times in your local timezone.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Data Storage and Security</h2>
+            <p>Your data is stored using <strong>Supabase</strong>, a secure cloud database and storage platform. All data is encrypted in transit (TLS) and at rest. Photos are stored in a private storage bucket and served via secure signed URLs.</p>
+            <p>Access to data is governed by row-level security policies. Group members can only see photos explicitly shared to their group. Personal photos are only visible to you.</p>
+        </div>
+
+        <div class="section">
+            <h2>Sharing Your Data</h2>
+            <p>Your data is shared only as follows:</p>
+            <ul>
+                <li><strong>Group members</strong> — photos and captions you share to a group are visible to all members of that group. Your display name (if set) is visible to group members.</li>
+                <li><strong>No one else</strong> — we do not share your data with third parties, advertisers, analytics providers, or data brokers.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Third-Party Services</h2>
+            <ul>
+                <li><strong>Supabase</strong> — database and file storage. <a href="https://supabase.com/privacy" target="_blank">Supabase Privacy Policy</a>.</li>
+                <li><strong>Expo</strong> — push notification delivery. <a href="https://expo.dev/privacy" target="_blank">Expo Privacy Policy</a>.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>What We Do NOT Do</h2>
+            <ul>
+                <li>We do <strong>not</strong> sell your data.</li>
+                <li>We do <strong>not</strong> share your data with advertisers.</li>
+                <li>We do <strong>not</strong> display ads.</li>
+                <li>We do <strong>not</strong> collect your location.</li>
+                <li>We do <strong>not</strong> access your contacts, health data, or microphone audio.</li>
+                <li>We do <strong>not</strong> use your data to train AI or machine learning models.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Deleting Your Data</h2>
+            <h3>Delete Your Account</h3>
+            <p>You can delete your account at any time from <strong>Settings → Delete account</strong>. This permanently deletes your device identifier, display name, all your food photos (including photo files from storage), and removes you from all groups. If you own a group, that group is also deleted. This action cannot be undone.</p>
+
+            <h3>Leave a Group</h3>
+            <p>You can leave any group you have joined from <strong>Settings → Groups → Leave</strong>. Leaving removes your photos from that group's shared view and removes you from the member list. Your photos remain on your personal timeline.</p>
+
+            <h3>Revoke Notification Permission</h3>
+            <p>You can revoke BapCal's notification permission at any time in iOS Settings. This stops future notifications but does not affect your stored data.</p>
+
+            <h3>Contact Us</h3>
+            <p>You may email <a href="mailto:zwkdevvv@gmail.com">zwkdevvv@gmail.com</a> to request data deletion.</p>
+        </div>
+
+        <div class="section">
+            <h2>Children's Privacy</h2>
+            <p>BapCal is not intended for children under 13. We do not knowingly collect information from children under 13. If you believe a child has provided us with personal information, please contact us and we will delete it promptly.</p>
+        </div>
+
+        <div class="section">
+            <h2>Changes to This Policy</h2>
+            <p>We may update this Privacy Policy from time to time. Changes will be reflected on this page with an updated effective date. Continued use of the app after changes constitutes acceptance of the revised policy.</p>
+        </div>
+
+        <div class="section">
+            <h2>Contact</h2>
+            <p>Questions or concerns about this Privacy Policy:</p>
+            <ul>
+                <li>Email: <a href="mailto:zwkdevvv@gmail.com">zwkdevvv@gmail.com</a></li>
+            </ul>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 BapCal. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>
